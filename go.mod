@@ -9,7 +9,7 @@ require (
 	github.com/ogen-go/ogen v1.24.0
 	github.com/sacloud/sacloud-sdk-go v0.5.0
 	github.com/sacloud/sakumock v0.13.0
-	golang.org/x/sys v0.49.0
+	golang.org/x/sys v0.50.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
